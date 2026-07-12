@@ -1,0 +1,52 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: #ffffff;
+    color:#333;
+    line-height:1.5;
+    padding:10px;
+}
+.container{
+    width:90%;
+    margin:auto;
+}
+p{
+    text-align: justify;
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+.left-img{
+    float:left;
+    width:340px;
+    height:220px;
+    object-fit:cover;
+    margin-right: 20px;
+    margin-bottom: 15px;
+}
+.right-img{
+    float:right;
+    width:340px;
+    height:220px;
+    object-fit:cover;
+    margin-left:20px;
+    margin-bottom:15px;
+}
+.container::after{
+    content:"";
+    display: block;
+    clear:both;
+}
+@media(Max-width:768px){
+    .left-img,
+    .right-img{
+        float:none;
+        display:block;
+        width:100%;
+        height:auto;
+        margin:0 0 20px 0;
+    }
+}
